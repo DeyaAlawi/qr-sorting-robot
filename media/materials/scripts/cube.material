@@ -1,0 +1,63 @@
+material Cube/Bin1
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture bin1_qr.PNG
+        filtering anisotropic
+        max_anisotropy 16
+      }
+    }
+  }
+}
+
+material Cube/Bin2
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture bin2_qr.PNG
+        filtering anisotropic
+        max_anisotropy 16
+      }
+    }
+  }
+}
+
+material Bin/LabelA
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture bin_a_label.png
+        filtering anisotropic
+        max_anisotropy 16
+      }
+    }
+  }
+}
+
+material Bin/LabelB
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture bin_b_label.png
+        filtering anisotropic
+        max_anisotropy 16
+      }
+    }
+  }
+}
